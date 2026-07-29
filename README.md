@@ -46,7 +46,7 @@ Six SSIS packages, orchestrated by a master package:
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/retail-dw-ssis-pipeline.git
+git clone https://github.com/Zain-Ahmed-Refaat/retail-dw-ssis-pipeline.git
 cd retail-dw-ssis-pipeline
 ```
 
