@@ -21,7 +21,7 @@ Six SSIS packages, orchestrated by a master package:
 
 | Package | Pattern | Notes |
 |---|---|---|
-| `DimDate.dtsx` | Static reference | Pre-populated by SQL script |
+| `DimDate.dtsx` | Static reference | Pre-populated by SQL script (skipped In SSIS, Run it in SSMS) |
 | `DimProduct.dtsx` | Staging + T-SQL `MERGE` (SCD1) | Insert new / update changed |
 | `DimStore.dtsx` | Staging + T-SQL `MERGE` (SCD1) | Same pattern |
 | `DimEmployee.dtsx` | Staging + T-SQL `MERGE` (SCD1) | Resolves `StoreKey` via JOIN in the MERGE |
@@ -46,7 +46,7 @@ Six SSIS packages, orchestrated by a master package:
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/retail-dw-ssis-pipeline.git
+git clone https://github.com/Zain-Ahmed-Refaat/retail-dw-ssis-pipeline.git
 cd retail-dw-ssis-pipeline
 ```
 
@@ -103,7 +103,7 @@ with `IsCurrent = 1` and `EndDate = NULL` (the current version).
 
 ## Analytical queries
 
-See `sql/analytical_queries.sql` *(if present)* for sample business questions this
+See `sql/analytical_queries.sql` for sample business questions this
 warehouse can answer — e.g. average price per district, best-selling product
 categories, top-performing agents.
 
