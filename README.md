@@ -21,7 +21,7 @@ Six SSIS packages, orchestrated by a master package:
 
 | Package | Pattern | Notes |
 |---|---|---|
-| `DimDate.dtsx` | Static reference | Pre-populated by SQL script |
+| `DimDate.dtsx` | Static reference | Pre-populated by SQL script (skipped in SSIS, Run it in SSMS) |
 | `DimProduct.dtsx` | Staging + T-SQL `MERGE` (SCD1) | Insert new / update changed |
 | `DimStore.dtsx` | Staging + T-SQL `MERGE` (SCD1) | Same pattern |
 | `DimEmployee.dtsx` | Staging + T-SQL `MERGE` (SCD1) | Resolves `StoreKey` via JOIN in the MERGE |
