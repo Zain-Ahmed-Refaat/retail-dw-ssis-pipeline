@@ -1,0 +1,25 @@
+# Visual Studio / SSIS build artifacts
+bin/
+obj/
+*.suo
+*.user
+*.dtsx.user
+*.ispac
+
+# SSIS cache / temp files
+*.deploymentmanifest
+*.publishsettings
+
+# Project user options (may contain local connection info)
+*.dtproj.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vs/
+.vscode/
+
+# Logs
+*.log

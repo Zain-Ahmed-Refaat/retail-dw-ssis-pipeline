@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.RetailSource"
+  DTS:DTSID="{09EEF089-670C-49E4-9934-B32A78D2A396}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=RetailSource;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Trust Server Certificate=True;Application Name=SSIS-RetailDW_SSIS-{09EEF089-670C-49E4-9934-B32A78D2A396}LocalHost.RetailSource;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
