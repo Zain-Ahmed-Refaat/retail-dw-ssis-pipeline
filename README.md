@@ -30,8 +30,7 @@ Six SSIS packages, orchestrated by a master package:
 | `master.dtsx` | Orchestrator | Runs all packages in dependency order via Execute Package Tasks |
 
 > **Why staging + MERGE instead of the classic Lookup/OLE DB Command pattern for the
-> dimensions?** The Arabic-language source data triggered SSIS code page conflicts
-> (1256 vs 1252) inside row-by-row transformations. Landing the raw extract in a
+> dimensions?** Landing the raw extract in a
 > staging table and letting SQL Server's native `MERGE` do the set-based upsert avoids
 > that entirely, and is also the higher-performance, more common pattern in production
 > SSIS pipelines.
