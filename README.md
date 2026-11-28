@@ -58,8 +58,8 @@ sql/02_create_dw_schema.sql        -- creates RetailDW star schema + DimDate + "
 sql/03_create_staging_tables.sql   -- creates staging tables used by the SSIS packages
 ```
 
-(`sql/04_merge_dimensions.sql` and `sql/05_test_pipeline.sql` are reference/test
-scripts — don't run them yet, see steps below.)
+(`sql/05_test_pipeline.sql` are reference/test
+script — don't run it yet, see steps below.)
 
 ### 3. Open the SSIS project in Visual Studio
 - **File → Open → Project/Solution** → select the `.sln` file
