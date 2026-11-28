@@ -38,7 +38,7 @@ Six SSIS packages, orchestrated by a master package:
 ## Prerequisites
 
 - **SQL Server** (any recent edition) with Windows Authentication
-- **Visual Studio** with the **SQL Server Integration Services (SSDT)** extension installed
+- **Visual Studio** with the **SQL Server Integration Services (SSIS)** extension installed
 - SSMS (or Azure Data Studio) to run the setup SQL scripts
 
 ## Setup — from clone to first run
